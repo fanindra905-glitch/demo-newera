@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to New Era Leading School in Gajularamaram. Building bright futures through quality primary education, experienced teachers, and safe campus.">
+    <title>New Era Leading School | Gajularamaram</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+
+    <!-- Animated Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-dot blue"></span>
+                <span class="logo-dot orange"></span>
+                <span class="logo-dot green"></span>
+            </div>
+            <h1 class="loader-title">New Era Leading School</h1>
+            <p class="loader-subtitle">Loading Bright Futures...</p>
+            <div class="loader-progress-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="main-header" class="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo" id="header-logo">
+                <div class="logo-icon">N</div>
+                <div class="logo-text">
+                    <span class="brand-title">New Era</span>
+                    <span class="brand-subtitle">Leading School</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#why-choose-us" class="nav-link">Why Us</a></li>
+                    <li><a href="#academics" class="nav-link">Academics</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <!-- Admissions CTA -->
+                <a href="#admissions" class="admissions-btn pulsing" id="nav-admissions-btn">
+                    <span>Admissions 2026-27</span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu">
+                    <i data-lucide="menu" class="menu-open"></i>
+                    <i data-lucide="x" class="menu-close hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer">
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#why-choose-us" class="mobile-nav-link">Why Us</a></li>
+            <li><a href="#academics" class="mobile-nav-link">Academics</a></li>
+            <li><a href="#facilities" class="mobile-nav-link">Facilities</a></li>
+            <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+            <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            <li>
+                <a href="#admissions" class="mobile-admissions-btn">Admissions 2026-27</a>
+            </li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <!-- Floating Educational Elements -->
+            <div class="floating-container">
+                <div class="floating-element book" style="top: 15%; left: 8%;"><i data-lucide="book-open"></i></div>
+                <div class="floating-element pencil" style="top: 25%; right: 12%;"><i data-lucide="pencil"></i></div>
+                <div class="floating-element star" style="bottom: 30%; left: 5%;"><i data-lucide="star"></i></div>
+                <div class="floating-element cap" style="bottom: 20%; right: 8%;"><i data-lucide="graduation-cap"></i></div>
+                <div class="floating-element ruler" style="top: 50%; left: 15%;"><i data-lucide="ruler"></i></div>
+                <div class="floating-element globe" style="top: 65%; right: 25%;"><i data-lucide="globe"></i></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Welcome to a New Era of Learning</span>
+                    <h1 class="hero-title">NEW ERA LEADING SCHOOL</h1>
+                    <p class="hero-tagline">Building Bright Futures Through Quality Education</p>
+                    <p class="hero-description">We foster a nurturing, active, and creative environment where your children don't just study, but discover their unique potential and build a strong lifelong foundation.</p>
+                    
+                    <div class="hero-ctas">
+                        <a href="#admissions" class="btn btn-primary" id="hero-enroll-btn">Enroll Your Child Now</a>
+                        <a href="#about" class="btn btn-outline" id="hero-learn-btn">Explore Our Method <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="image-frame-bg"></div>
+                    <div class="image-frame">
+                        <img src="assets/hero_kids.png" alt="Happy school children learning and participating in activities" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Safe, Smart & Caring Education</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-img-container">
+                        <div class="about-decor"></div>
+                        <img src="assets/smart_classroom.png" alt="Children in smart classroom" class="about-img">
+                    </div>
+                    <div class="about-content">
+                        <h3>Nurturing Young Minds to Lead Tomorrow</h3>
+                        <p>At New Era Leading School, we believe that early childhood education is the cornerstone of lifelong success. Located in Gajularamaram, our school combines modern smart educational tools with a compassionate, child-centered teaching approach.</p>
+                        
+                        <div class="about-features">
+                            <div class="about-feature-item">
+                                <div class="about-icon-wrapper blue-bg"><i data-lucide="users-2"></i></div>
+                                <div>
+                                    <h4>Experienced & Caring Teachers</h4>
+                                    <p>Our educators are highly qualified and trained in child psychology and modern pedagogy.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="about-icon-wrapper orange-bg"><i data-lucide="heart-handshake"></i></div>
+                                <div>
+                                    <h4>Safe & Nurturing Environment</h4>
+                                    <p>We prioritize physical safety and emotional security so children feel free to explore.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="about-icon-wrapper green-bg"><i data-lucide="graduation-cap"></i></div>
+                                <div>
+                                    <h4>Modern Teaching Methods</h4>
+                                    <p>We blend activity-based, interactive lessons with computer education and arts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Animated Statistics Counter -->
+                <div id="stats-counter" class="stats-container grid-4">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="star"></i></div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="users"></i></div>
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Happy Students</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="graduation-cap"></i></div>
+                        <div class="stat-number" data-target="30">0</div>
+                        <div class="stat-label">Expert Educators</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="smile"></i></div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Student-Teacher Ratio (15:1)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="why-section section-padding bg-gradient scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Our Advantages</span>
+                    <h2 class="section-title">Why Parents Trust Us</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="why-grid grid-3">
+                    <div class="why-card">
+                        <div class="why-icon blue"><i data-lucide="award"></i></div>
+                        <h3>Qualified & Dedicated Teachers</h3>
+                        <p>Compassionate educators focusing on customized child development plans.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon orange"><i data-lucide="monitor"></i></div>
+                        <h3>Smart Classrooms</h3>
+                        <p>Interactive screens and multimedia projectors to make learning visual and fun.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon green"><i data-lucide="puzzle"></i></div>
+                        <h3>Activity-Based Learning</h3>
+                        <p>Puzzles, roleplay, and experiments that foster creative thinking.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon yellow"><i data-lucide="sparkles"></i></div>
+                        <h3>Individual Attention</h3>
+                        <p>Small batch sizes ensure no student is left behind in learning.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon red"><i data-lucide="shield-check"></i></div>
+                        <h3>Safe Campus</h3>
+                        <p>Strict visitor screening, secure entryways, and diligent student monitoring.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon violet"><i data-lucide="trophy"></i></div>
+                        <h3>Sports & Physical Activities</h3>
+                        <p>Spacious sports fields and physical coordinators for fitness and coordination.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon pink"><i data-lucide="palette"></i></div>
+                        <h3>Arts & Cultural Programs</h3>
+                        <p>Drawing, painting, drama, dance, and music programs to develop talents.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon teal"><i data-lucide="clipboard-check"></i></div>
+                        <h3>Regular Assessments</h3>
+                        <p>Frequent stress-free check-ins and performance analysis shared with parents.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon sky"><i data-lucide="heart"></i></div>
+                        <h3>Value-Based Education</h3>
+                        <p>Instilling moral values, ethics, empathy, and character-building guidelines.</p>
+                    </div>
+                    <div class="why-card full-width-card">
+                        <div class="why-icon primary"><i data-lucide="laptop"></i></div>
+                        <h3>Digital Learning Support</h3>
+                        <p>Online portal updates, learning applications, and home study assistance resources.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics Section -->
+        <section id="academics" class="academics-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Academics</span>
+                    <h2 class="section-title">Our Learning Pathways</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="academics-tabs-container">
+                    <div class="tabs-nav">
+                        <button class="tab-btn active" data-tab="nursery">Nursery & Pre-School</button>
+                        <button class="tab-btn" data-tab="primary">Primary Classes (I - V)</button>
+                    </div>
+
+                    <div class="tabs-content">
+                        <!-- Nursery Tab -->
+                        <div class="tab-pane active" id="nursery">
+                            <div class="tab-grid">
+                                <div class="tab-text">
+                                    <h3>Nurturing Play & Fundamentals</h3>
+                                    <p>Our Early Years program is designed to ease the transition from home to school. We focus heavily on sensory development, play, socialization, and confidence.</p>
+                                    <ul class="academic-list">
+                                        <li><i data-lucide="check-circle" class="green-text"></i> Play-based phonics and pre-reading skills.</li>
+                                        <li><i data-lucide="check-circle" class="green-text"></i> Sensory exploration and fine motor coordination.</li>
+                                        <li><i data-lucide="check-circle" class="green-text"></i> Basic numeracy using tangible toys and puzzles.</li>
+                                        <li><i data-lucide="check-circle" class="green-text"></i> Interactive storytelling and expression workshops.</li>
+                                    </ul>
+                                    <div class="age-badge">Ages: 2.5 - 5 Years</div>
+                                </div>
+                                <div class="tab-features-grid">
+                                    <div class="academic-subcard blue-light">
+                                        <i data-lucide="message-circle-code"></i>
+                                        <h4>Communication Skills</h4>
+                                        <p>Early vocabulary development and interactive dialogue.</p>
+                                    </div>
+                                    <div class="academic-subcard orange-light">
+                                        <i data-lucide="palette"></i>
+                                        <h4>Creative Arts</h4>
+                                        <p>Finger painting, crafting, and rhythmic music exposure.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Primary Tab -->
+                        <div class="tab-pane" id="primary">
+                            <div class="tab-grid">
+                                <div class="tab-text">
+                                    <h3>Advanced Cognitive Foundation</h3>
+                                    <p>Our primary curriculum emphasizes structured academic excellence and critical inquiry. We follow interactive, smart methods to build concept clarity.</p>
+                                    <ul class="academic-list">
+                                        <li><i data-lucide="check-circle" class="blue-text"></i> Comprehensive English Language & Communication.</li>
+                                        <li><i data-lucide="check-circle" class="blue-text"></i> Mathematical concepts, logical reasoning, and drills.</li>
+                                        <li><i data-lucide="check-circle" class="blue-text"></i> General Science and Environmental Studies (EVS).</li>
+                                        <li><i data-lucide="check-circle" class="blue-text"></i> Introductory coding and Computer Literacy basics.</li>
+                                    </ul>
+                                    <div class="age-badge bg-blue">Ages: 6 - 10 Years</div>
+                                </div>
+                                <div class="tab-features-grid">
+                                    <div class="academic-subcard green-light">
+                                        <i data-lucide="binary"></i>
+                                        <h4>Math & Science</h4>
+                                        <p>Interactive laboratory experiments and problem-solving modules.</p>
+                                    </div>
+                                    <div class="academic-subcard purple-light">
+                                        <i data-lucide="terminal"></i>
+                                        <h4>Computer Lab</h4>
+                                        <p>Hands-on basic computer tasks, programming logic, and security.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="facilities-section section-padding bg-gradient scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Our Campus</span>
+                    <h2 class="section-title">Modern Facilities For Growth</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="facilities-grid grid-4">
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="tv"></i></div>
+                        <h4>Smart Classrooms</h4>
+                        <p>Audiovisual interactive screens and colorful ergonomic desks.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="book-open"></i></div>
+                        <h4>Well-Stocked Library</h4>
+                        <p>Age-appropriate storybooks, picture dictionaries, and kids' literature.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="pc-case"></i></div>
+                        <h4>Computer Lab</h4>
+                        <p>Child-safe monitored terminals running educational software.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="smile"></i></div>
+                        <h4>Spacious Play Area</h4>
+                        <p>Safe indoor and outdoor recreation fields with certified toys.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="shield-alert"></i></div>
+                        <h4>CCTV Security</h4>
+                        <p>24/7 CCTV surveillance throughout classrooms, gates, corridors.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="droplet"></i></div>
+                        <h4>Clean Drinking Water</h4>
+                        <p>Advanced RO purification water systems installed on campus.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="bus"></i></div>
+                        <h4>Transport Facility</h4>
+                        <p>GPS-enabled buses with supervisors for safe pick-up/drop-off.</p>
+                    </div>
+                    <div class="facility-card">
+                        <div class="facility-icon"><i data-lucide="pill"></i></div>
+                        <h4>First Aid Support</h4>
+                        <p>Qualified staff, well-equipped infirmary and local emergency links.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Moments We Share</span>
+                    <h2 class="section-title">Life at New Era</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="gallery-filter">
+                    <button class="filter-btn active" data-filter="all">All Photos</button>
+                    <button class="filter-btn" data-filter="classes">Classrooms</button>
+                    <button class="filter-btn" data-filter="sports">Sports</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                </div>
+
+                <div class="gallery-masonry" id="gallery-grid">
+                    <!-- Photo 1 -->
+                    <div class="gallery-item classes">
+                        <img src="assets/smart_classroom.png" alt="Smart Classroom math session">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Classroom</span>
+                            <h4>Interactive Math Class</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                    <!-- Photo 2 -->
+                    <div class="gallery-item sports">
+                        <img src="assets/play_area.png" alt="Children on slides and swings">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Sports</span>
+                            <h4>Playground Recess Fun</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                    <!-- Photo 3 -->
+                    <div class="gallery-item events">
+                        <img src="assets/school_activities.png" alt="Arts and crafts day">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Events</span>
+                            <h4>Annual Arts & Crafts Festival</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                    <!-- Photo 4 -->
+                    <div class="gallery-item classes">
+                        <img src="assets/school_library.png" alt="Storybook reading section">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Classroom</span>
+                            <h4>Young Storybook Readers</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                    <!-- Photo 5 -->
+                    <div class="gallery-item classes">
+                        <img src="assets/computer_lab.png" alt="Kids coding in computer lab">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Classroom</span>
+                            <h4>Interactive Coding Lab</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                    <!-- Photo 6 -->
+                    <div class="gallery-item events">
+                        <img src="assets/hero_kids.png" alt="Children learning with blocks">
+                        <div class="gallery-overlay">
+                            <span class="gallery-tag">Events</span>
+                            <h4>Happy Learners Circle</h4>
+                            <button class="lightbox-trigger" aria-label="Zoom image"><i data-lucide="zoom-in"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Lightbox Modal -->
+        <div id="lightbox-modal" class="lightbox-modal">
+            <span class="lightbox-close">&times;</span>
+            <button class="lightbox-arrow prev" aria-label="Previous image"><i data-lucide="chevron-left"></i></button>
+            <div class="lightbox-content-wrapper">
+                <img id="lightbox-img" class="lightbox-img" src="" alt="Zoomed image">
+                <p id="lightbox-caption" class="lightbox-caption"></p>
+            </div>
+            <button class="lightbox-arrow next" aria-label="Next image"><i data-lucide="chevron-right"></i></button>
+        </div>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding bg-gradient scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Parents Say About Us</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="testimonials-slider-container">
+                    <div class="testimonials-slider" id="testimonial-slider">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                </div>
+                                <p class="review-text">"My daughter was extremely shy, but the teachers at New Era gave her special attention. In just six months, her communication skills and reading confidence have soared. Highly recommended!"</p>
+                                <div class="parent-info">
+                                    <div class="parent-avatar bg-blue">S</div>
+                                    <div>
+                                        <h4 class="parent-name">Srinivas Rao</h4>
+                                        <span class="parent-relation">Parent of Shreya (Class II)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                </div>
+                                <p class="review-text">"The smart classrooms and activity-based learning really keep kids engaged. My son runs to school every morning! Parent-teacher communication is very open and reassuring."</p>
+                                <div class="parent-info">
+                                    <div class="parent-avatar bg-orange">M</div>
+                                    <div>
+                                        <h4 class="parent-name">Meera K.</h4>
+                                        <span class="parent-relation">Parent of Advait (LKG)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="rating">
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star filled"></i>
+                                    <i data-lucide="star" class="star-half filled"></i>
+                                </div>
+                                <p class="review-text">"Highly safe campus and very professional management. The transport supervisors are always punctual and caring. We are very satisfied with both academic and value-based training."</p>
+                                <div class="parent-info">
+                                    <div class="parent-avatar bg-green">R</div>
+                                    <div>
+                                        <h4 class="parent-name">Rakesh Sharma</h4>
+                                        <span class="parent-relation">Parent of Kartik (Class IV)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide Controls -->
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions Section -->
+        <section id="admissions" class="admissions-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="admissions-container">
+                    <div class="admissions-banner">
+                        <span class="banner-badge">Enrollment Open</span>
+                        <h2>Admissions Open for Academic Year 2026-27</h2>
+                        <p>Give your child the foundation they deserve. Fill out our simple inquiry form, and our admissions advisor will contact you within 24 hours to schedule a campus tour.</p>
+                        
+                        <div class="banner-details">
+                            <div class="detail-item">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>No Stress Entrance Evaluation</span>
+                            </div>
+                            <div class="detail-item">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>Sibling Discounts Available</span>
+                            </div>
+                            <div class="detail-item">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>Personal Campus Tours</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="admissions-form-wrapper">
+                        <h3>Online Inquiry Form</h3>
+                        <form id="admissions-form" class="admissions-form" novalidate>
+                            <div class="form-group">
+                                <label for="parent-name">Parent / Guardian Name *</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="parent-name" name="parent-name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="parent-name-error">Parent's name is required</span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-name">Student's Name *</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="smile" class="input-icon"></i>
+                                        <input type="text" id="student-name" name="student-name" placeholder="Jimmy Doe" required>
+                                    </div>
+                                    <span class="error-msg" id="student-name-error">Student's name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="grade-applied">Grade / Class *</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="school" class="input-icon"></i>
+                                        <select id="grade-applied" name="grade-applied" required>
+                                            <option value="" disabled selected>Select Grade</option>
+                                            <option value="nursery">Nursery</option>
+                                            <option value="lkg">LKG</option>
+                                            <option value="ukg">UKG</option>
+                                            <option value="class-1">Class I</option>
+                                            <option value="class-2">Class II</option>
+                                            <option value="class-3">Class III</option>
+                                            <option value="class-4">Class IV</option>
+                                            <option value="class-5">Class V</option>
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="grade-error">Please select a class</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="phone" class="input-icon"></i>
+                                        <input type="tel" id="phone" name="phone" placeholder="9876543210" pattern="[0-9]{10}" required>
+                                    </div>
+                                    <span class="error-msg" id="phone-error">Please enter a valid 10-digit number</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="mail" class="input-icon"></i>
+                                        <input type="email" id="email" name="email" placeholder="parent@example.com">
+                                    </div>
+                                    <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Additional Message / Inquiries</label>
+                                <div class="input-wrapper text-area-wrapper">
+                                    <i data-lucide="message-square" class="input-icon"></i>
+                                    <textarea id="message" name="message" rows="3" placeholder="Tell us more about your child or ask a question..."></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn" id="form-submit-btn">
+                                <span>Submit Inquiry</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+
+                        <!-- Success Popup Modal -->
+                        <div id="form-success-popup" class="form-success-popup hidden">
+                            <div class="success-icon"><i data-lucide="badge-check"></i></div>
+                            <h4>Inquiry Submitted!</h4>
+                            <p>Thank you for reaching out. Our admissions counselor will call you shortly at <span id="confirmed-phone"></span>.</p>
+                            <button id="success-close-btn" class="success-close-btn">Done</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding bg-gradient scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Reach Us</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="header-bar"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Contact Information</h3>
+                        <p>Have questions? We would love to welcome you to our school. Visit us or write to us anytime.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <h4>School Address</h4>
+                                    <p>Gajularamaram, Near Jeedimetla, Hyderabad, Telangana, 500055</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="phone-call"></i></div>
+                                <div>
+                                    <h4>Phone Number</h4>
+                                    <p>+91 98480 22338 / +91 40 2345 6789</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <h4>Email Address</h4>
+                                    <p>admissions@neweraschool.edu.in</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-wrapper">
+                            <h4>Follow Our Activities</h4>
+                            <div class="social-links">
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+                                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9"/></svg></a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Styled Map Block -->
+                    <div class="map-container">
+                        <div class="map-overlay-card">
+                            <div class="map-icon"><i data-lucide="map"></i></div>
+                            <h4>New Era Leading School</h4>
+                            <p>Gajularamaram, Hyderabad</p>
+                            <a href="https://maps.google.com/?q=Gajularamaram+Hyderabad" target="_blank" rel="noopener noreferrer" class="directions-btn">Get Directions <i data-lucide="navigation"></i></a>
+                        </div>
+                        <!-- Embedded map showing Gajularamaram area -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15217.472147370396!2d78.41164998715822!3d17.537651000000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8e2fb8d022b7%3A0xe54d8ecb1cfdbfc!2sGajularamaram%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1719225000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="School Location Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">N</div>
+                <h3>New Era Leading School</h3>
+                <p>"Building Bright Futures Through Quality Education"</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#why-choose-us">Why Choose Us</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Facilities & Details</h4>
+                <ul class="footer-links">
+                    <li><a href="#facilities">Campus Facilities</a></li>
+                    <li><a href="#gallery">School Gallery</a></li>
+                    <li><a href="#testimonials">Parent Testimonials</a></li>
+                    <li><a href="#admissions">Admissions Inquiry</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 New Era Leading School. All rights reserved. Designed with love for bright futures.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <!-- WhatsApp Contact Button -->
+    <a href="https://wa.me/919848022338?text=Hello!%20I%20am%20interested%20in%20admissions%20at%20New%20Era%20Leading%20School." class="whatsapp-float-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="whatsapp-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll back to top">
+        <i data-lucide="chevrons-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
